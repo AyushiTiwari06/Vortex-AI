@@ -285,8 +285,13 @@ This project is licensed under the **ISC License** - see the [LICENSE](LICENSE) 
 ### **Need Help?**
 
 📧 **Email:** [vortex@ayushi.me](mailto:vortex@ayushi.me)  
+<<<<<<< HEAD
 🐛 **Issues:** [GitHub Issues](https://github.com/AyushiTiwari06/Vortex-AI.git/issues)  
 💬 **Discussions:** [GitHub Discussions](https://github.com/AyushiTiwari06/Vortex-AI.git/discussions)  
+=======
+🐛 **Issues:** [GitHub Issues](https://github.com/AyushiTiwari06/vortex-ai/issues)  
+💬 **Discussions:** [GitHub Discussions](https://github.com/AyushiTiwari06/vortex-ai/discussions)  
+>>>>>>> e172899cab6fc1761645b592bca8c6b75eda8e93
 
 </div>
 
