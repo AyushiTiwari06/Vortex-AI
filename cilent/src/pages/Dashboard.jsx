@@ -12,33 +12,7 @@ const Dashboard = () => {
   const [creations, setCreations] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // By rishi
-
-  // const { getToken } = useAuth();
-
-  // const getDashboardData = async () => {
-  //   try {
-  //     const { data } = await axios.get("api/user/get-user-creations", {
-  //       headers: { Authorization: `Bearer ${await getToken()}` },
-  //     });
-  //     console.log("Dashboard Data:", data);
-  //     if (data.success) {
-  //       setCreations(data.creations);
-  //     } else {
-  //       toast.error(data.message || "Failed to fetch creations");
-  //     }
-  //   } catch (error) {
-  //     toast.error(error.message || "An error occurred while fetching creations");
-  //   }
-  //   setLoading(false)
-  // };
-    // useEffect(() => {
-    // getDashboardData();
-  // }, []);
-
-
-  // by chatgpt
-  const { getToken, isLoaded, isSignedIn } = useAuth();
+ const { getToken, isLoaded, isSignedIn } = useAuth();
 
 const getDashboardData = async () => {
   try {
